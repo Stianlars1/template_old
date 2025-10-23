@@ -1,0 +1,27 @@
+.nav .list {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.nav .list .item,
+.nav .list .button {
+  color: hsl(var(--foreground));
+  text-decoration: none;
+}
+.nav .list .item:hover {
+  text-decoration: underline;
+}
+.nav .list .button {
+  padding: 0.5rem 1.2rem;
+  border-radius: 0.5rem;
+  background-color: hsl(var(--primary));
+  border: 1px solid hsl(var(--border));
+  transition: all 0.2s ease;
+  color: hsl(var(--white));
+}
+.nav .list .button:hover {
+  background-color: hsl(var(--primary)/0.8);
+  border-color: hsl(var(--foreground)/0.25);
+}
+
+/*# sourceMappingURL=shellNav.module.css.map */

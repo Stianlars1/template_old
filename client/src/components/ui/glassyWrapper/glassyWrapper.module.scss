@@ -1,0 +1,15 @@
+.glassyWrapper {
+  padding: 1.5rem;
+  background-color: hsl(var(--card) / 0.45);
+  backdrop-filter: blur(12px);
+  margin: 0 auto;
+  width: max-content;
+  border-radius: 16px;
+
+  border: 2px solid hsl(var(--border) / 0.4);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}

@@ -1,0 +1,37 @@
+.shell {
+  width: 100%;
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 1rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 6rem;
+  align-items: center;
+}
+.shell .header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.shell .header .logoWrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: hsl(var(--foreground)/0.85);
+  text-decoration: none;
+}
+.shell .header .logoWrapper:hover {
+  color: hsl(var(--foreground)/1);
+}
+.shell .header .logoWrapper .logoText {
+  font-size: 1.25rem;
+}
+.shell .header .logoWrapper .logoText .fontSONIO {
+  font-weight: 900;
+}
+.shell .header .logoWrapper .logoText .fontFM {
+  font-weight: 500;
+}
+
+/*# sourceMappingURL=shell.module.css.map */

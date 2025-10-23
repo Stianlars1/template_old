@@ -1,0 +1,33 @@
+.nav {
+  .list {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    .item,
+    .button {
+      color: hsl(var(--foreground));
+      text-decoration: none;
+    }
+
+    .item {
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+
+    .button {
+      padding: 0.5rem 1.2rem;
+      border-radius: 0.5rem;
+      background-color: hsl(var(--primary));
+      border: 1px solid hsl(var(--border));
+      transition: all 0.2s ease;
+      color: hsl(var(--white));
+
+      &:hover {
+        background-color: hsl(var(--primary) / 0.8);
+        border-color: hsl(var(--foreground) / 0.25);
+      }
+    }
+  }
+}

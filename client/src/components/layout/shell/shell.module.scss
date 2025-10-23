@@ -1,0 +1,41 @@
+.shell {
+  width: 100%;
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 1rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 6rem;
+  align-items: center;
+
+  .header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .logoWrapper {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: hsl(var(--foreground) / 0.85);
+      text-decoration: none;
+
+      &:hover {
+        color: hsl(var(--foreground) / 1);
+      }
+
+      .logoText {
+        font-size: 1.25rem;
+
+        .fontSONIO {
+          font-weight: 900;
+        }
+
+        .fontFM {
+          font-weight: 500;
+        }
+      }
+    }
+  }
+}
